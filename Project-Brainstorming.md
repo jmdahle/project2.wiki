@@ -21,19 +21,19 @@
 
 ## Routes
 ### Menu
-GET / - home page
-GET /menu - menu page
-GET /api/smoothies - returns all smoothies and details
-GET /api/smoothie/:smoothie_id - returns smoothie details
-PUT /api/smoothie/:smoothie_id - purchase smoothie
+* GET / - home page
+* GET /menu - menu page
+* GET /api/smoothies - returns all smoothies and details
+* GET /api/smoothie/:smoothie_id - returns smoothie details
+* PUT /api/smoothie/:smoothie_id - purchase smoothie
 ### Manager
-GET /manager - manager page
-GET /api/ingredients - stock of ingredients
-GET /api/freshness - stock of ingredients by expiration
-GET /api/sales
-PUT /api/restock/:ingredient_id
-PUT /api/recipe/:smoothie_id
-POST /api/recipe
+* GET /manager - manager page
+* GET /api/ingredients - stock of ingredients
+* GET /api/freshness - stock of ingredients by expiration
+* GET /api/sales
+* PUT /api/restock/:ingredient_id
+* PUT /api/recipe/:smoothie_id
+* POST /api/recipe
 
 ## Models
 * Smoothies
