@@ -12,5 +12,5 @@
 * Antoinne
 * John
 * Sara - project manager
-* Violet
+* Violet - front-end
 
