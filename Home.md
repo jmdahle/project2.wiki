@@ -1,7 +1,7 @@
 ## Overview
 
 ## Deliverables
-* Program that meets requirements
+* Program that meets requirements [see details](https://github.com/jmdahle/project2/wiki/Requirements)
     * New technology
     * Deployed to Heroku
 * Presentation
