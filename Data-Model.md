@@ -13,7 +13,7 @@ Sequelize and Express use model information for several purposes:
 * to create the database, 
 * interact with the database (in SQL through Sequelize)
 * deliver data to an "HTML Route" into an HTML template engine (handlebars)
-* deliver JSON data to an "API Route" (server side ExpressJS and client side JavaScript).
+* receive or deliver JSON data through an "API Route" (server side ExpressJS and client side JavaScript).
 
 
 ### Location
@@ -64,9 +64,6 @@ module.exports = function(sequelize, DataTypes) {
     return Smoothie;
   };
 ```
-
-
-
 
 #### Ingredient - in models/Ingredient.js
 Ingredients are separated from the smoothie to permit using a recipe for each smoothie.  This complicates the data model significantly but also provides additional opportunities to extend the model.  With ingredients separated:
