@@ -20,7 +20,7 @@ Leafy Greens/Vegetables:
 
 Liquid/Dairy Base:
 * Milk
-* Water
+* Water/Ice
 * Yogurt
 * Ice Cream
 * Coconut Milk
