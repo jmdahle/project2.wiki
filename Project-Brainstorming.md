@@ -13,8 +13,6 @@
 * Manager (dashboard)
     * Alert to low or expiring ingredients
     * Restock ingredient
-    * Add smoothies (and select ingredients)
-    * Category management (add categories, assign categories)
     * Sales by smoothie (future development - by machine)
 
 * New smoothie recipe, edit smoothie recipe, create/modify categories
