@@ -25,3 +25,4 @@ Liquid/Dairy Base:
 * Ice Cream
 * Coconut Milk
 * Almond Milk
+* Oatmeal Milk
