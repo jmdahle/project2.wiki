@@ -16,7 +16,6 @@ Leafy Greens/Vegetables:
 * Romaine Lettuce
 * Collards
 * Swiss Chards
-* Chia Seeds (?)
 
 Liquid/Dairy Base:
 * Milk
