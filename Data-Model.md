@@ -23,7 +23,6 @@ Models are defined in the models subdirectory and export an object definition of
 ### Models
 Below are model definitions
 
-
 #### Smothii - in models/Smothii.js
 Smothii is the final product offered in the vending machine.  It has the following attributes (database columns):
 * id - unique id and primary key
@@ -34,50 +33,10 @@ Smothii is the final product offered in the vending machine.  It has the followi
 * smothii_price - the current price of the smothii
 * smothii_available - True/False for whether all of the smothii ingredients are available
 * smothii_total_sold - keep track of total sales of the smothii
+* smothii_category - the category for the smothii (either 'user' for user-created, 'fruit' for pre-defined (by us) fruit-based smothiis, and 'vege' for pre-defined (by us) vegetable-based smothiis.
 
 
-##### Smothii sequelize model
-```javascript
-module.exports = function(sequelize, DataTypes) {
-    const Smothii = sequelize.define("Smothii", {
-        smothii_name: {
-            type: DataTypes.STRING,
-            allowNull: false
-        },
-        smothii_description: {
-            type: DataTypes.TEXT
-        },
-        smothii_creator: {
-            type: DataTypes.STRING
-        },
-        smothii_image_url: {
-            type: DataTypes.STRING
-        },
-        smothii_price: {
-            type:  DataTypes.DECIMAL (12,2),
-            defaultValue: 0
-        },
-        smothii_available: {
-            type: DataTypes.BOOLEAN,
-            allowNull: false,
-            defaultValue: false
-        },
-        smothii_total_sold: {
-            type: DataTypes.INTEGER,
-            defaultValue: 0
-        }
-    }, {
-        timestamps: false
-    });
 
-    Smothii.associate  = (models) => {
-        Smothii.hasMany(models.Recipe, {
-            onDelete: 'cascade'
-        });
-    }
-    return Smothii;
-  };
-```
 
 #### Ingredient - in models/Ingredient.js
 Ingredients are separated from the smothii to permit using a recipe for each smothii.  This complicates the data model significantly but also provides additional opportunities to extend the model.  With ingredients separated:
@@ -94,47 +53,6 @@ Ingredients are used by the selection of a smothii to purchase.  Ingredients are
 * ingredient_capacity - maximum total number of units
 * ingredient_restock_amount - number of units in a restock
 * ingredient_restock_price - the cost of restock
-
-
-##### Ingredient sequelize model
-```javascript
-module.exports = function(sequelize, DataTypes) {
-    const Ingredient = sequelize.define("Ingredient", {
-        ingredient_name: {
-            type: DataTypes.STRING,
-            allowNull: false
-        },
-        ingredient_unit: {
-            type: DataTypes.STRING
-        },
-        ingredient_inventory: {
-            type: DataTypes.INTEGER,
-            allowNull: false,
-            defaultValue: 0
-        },
-        ingredient_capacity: {
-            type: DataTypes.INTEGER
-        },
-        ingredient_restock_amount: {
-            type: DataTypes.INTEGER
-        },
-        ingredient_restock_price: {
-            type: DataTypes.DECIMAL(12,2)
-        }
-    }, {
-        timestamps: false
-    });
-
-
-    Ingredient.associate  = (models) => {
-        Ingredient.hasMany(models.Recipe, {
-            onDelete: 'cascade'
-        });
-    }
-    return Ingredient;
-  };
-```
-
 
 #### Recipe - in models/Recipe.js
 A recipe defines the Ingredients needed to make an individual smothii.  An individual Recipe will have the following attributes (database columns):
