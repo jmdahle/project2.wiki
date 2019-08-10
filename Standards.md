@@ -1,4 +1,5 @@
 ### ingredient-card
+the ingredient-card can be easily placed inside of a div called <div class='card deck><div>
 ```html
 <div class='card ingredient-select ingredient-card' style='width: 150px;' data-ingredient-id='${ingredient.id}'>
     <img src='${ingredient.ingredient_image_url}' class='card-img-top ingredient-card-image' alt='${ingredient.ingredient_name}'>
@@ -9,7 +10,6 @@
 </div>
 ````
 
-* the ingredient-card can be easily placed inside of a div called <div class='card deck><div>
 
 ### smothii-small
 ```html
