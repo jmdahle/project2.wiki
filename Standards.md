@@ -12,13 +12,15 @@
 * the ingredient-card can be easily placed inside of a div called <div class='card deck><div>
 
 ### smothii-small
+```html
 <div class='card smothii-small' data-smothii-id='${smothii.id}>
     <img src='${smothii.smothii_image_url}' class='card-img-top smoothie-small-image' alt='$smothii.smothii_name}'>
     <div class='card-body'>
     <h5 class='card title'>${smothii.smothii_name}</h5>
     </div>
 </div>
-
+```
+'
 ### smothii-small-ingredientlist
 This is a "button" with a "tooltip" attached.  The button push to hide or show the tooltip (e.g., for a button named 'fun-button' use ```$('#fun-button').tooltip('show')```
 
