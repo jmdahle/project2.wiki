@@ -4,7 +4,8 @@ API requests are served on specific endpoints to a client; JSON data will be ret
 #### API endpoints
 * ```post '/api/add/smoothie'``` - add a smothii
 * ```get '/api/smothiis'``` - return all smothiis
-* ```get '/api/smothii/:smothii_id'``` - get the smothii with id = smothii_id
+* ```get '/api/smothii/detail/:smothii_id'``` - get the smothii detail for smothii with id = smothii_id
+* ```get '/api/smothii/:category'``` - get the smothiis with category = category (user, vege, fruit)
 * ```put '/api/update/smothii'``` - update smothii with id = smothii_id
 * ```get '/api/ingredients'``` - return all ingredients
 * ```get '/api/ingredient/:ingredient_id'``` - return the indgredient with id = ingredient_id
