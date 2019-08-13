@@ -7,7 +7,6 @@
 * Presentation
 
 ## Team Roles
-"team approach"
 * Adina
 * Antoinne
 * John
